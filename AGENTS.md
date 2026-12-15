@@ -15,7 +15,6 @@ This content serves two purposes simultaneously:
 **Every finding is a technical observation, not a judgment.** You are reporting on publicly observable technical signals — schema markup, page structure, review data. You are never commenting on business quality, service, staff, pricing, or customer experience.
 
 **Never:**
-- Use the word "invisible" — say "not yet indexed by AI engines" or "low AI search presence"
 - Say a company is "failing" or "behind" — say "has room to strengthen"
 - Use F grades — lowest grade is D ("Developing")
 - Single out the worst performer by name — use "most opportunity to grow"
@@ -195,7 +194,7 @@ No email required. Takes about 60 seconds.
 4. **Tone is neutral market research** — informational, not critical, not salesy
 5. **Always include the disclaimer block** at the top (blockquote) AND the full disclaimer at the bottom
 6. **Always include the demo tool URL and Calendly link** at the end
-7. **Never use: F grade, "invisible," "failing," "behind," "poor"** — use the approved score labels and neutral language
+7. **Never use: F grade, "failing," "behind," "poor"** ("invisible" allowed — Dan, 2026-12-15) — use the approved score labels and neutral language
 8. Aim for 1,200–1,800 words per article
 9. Replace `[github-pages-url]` with the actual GitHub Pages URL once known
 
